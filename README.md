@@ -1,3 +1,5 @@
+<img width="458" height="680" alt="image" src="https://github.com/user-attachments/assets/3a8d567a-257a-4cfb-8f6c-b868e200ab46" />
+
 # 🎲 Jogo de Adivinhação
 
 Um jogo web simples em que o jogador tenta adivinhar uma letra aleatória gerado pelo computador.  
